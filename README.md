@@ -1,11 +1,5 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name: Shri Sai Mathurya V| | **Reg. No.: 26008688| |
-|---|---|---|---|
-| **Date: 22/11/2026 | | **Batch / Section: 26ODJ088 | |
-
----
-
 ## AIM
 
 To study the half wave and full wave bridge rectifiers with and without filter and to observe their input and output waveforms using Proteus.
